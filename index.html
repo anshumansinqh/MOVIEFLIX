@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodFlix - Where Your Mood Meets the Perfect Movie</title>
+    <meta name="description" content="Discover movies that match your mood with AI-powered recommendations. Choose your emotion and get personalized cinematic experiences.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎬</span>
+                <h1>MoodFlix</h1>
+            </div>
+            <div class="nav-tabs">
+                <button class="tab-btn active" data-tab="home">
+                    <span class="tab-icon">🏠</span>
+                    Home
+                </button>
+                <button class="tab-btn" data-tab="moods">
+                    <span class="tab-icon">😊</span>
+                    Moods
+                </button>
+                <button class="tab-btn" data-tab="favourites">
+                    <span class="tab-icon">❤️</span>
+                    Favourites
+                </button>
+                <button class="tab-btn" data-tab="about">
+                    <span class="tab-icon">🎥</span>
+                    About
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Tab Content -->
+        <div class="tab-content active" id="home-tab">
+            <section class="hero">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <h4 class="hero-title">Find Flicks for Your Feels</h4>
+                        <p class="hero-subtitle">Let your feelings binge for you</p>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">10K+</span>
+                                <span class="stat-label">Movies</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">6</span>
+                                <span class="stat-label">Mood Categories</span>
+                            </div>
+                        </div>
+                        <div class="hero-cta">
+                            <button class="btn btn-primary" onclick="switchToTab('moods')">
+                                <span class="btn-icon">🎭</span>
+                                Start Your Mood Journey
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="floating-card">
+                            <div class="card-icon">🎬✨</div>
+                            <div class="card-text">Your Perfect Movie Awaits</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features-preview">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2>Why Choose MoodFlix?</h2>
+                        <p>Experience intelligent mood-matching for the perfect movie discovery</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">🧠</div>
+                            <h3>AI-Powered Matching</h3>
+                            <p>Advanced algorithms find the perfect cinematic match for your mood.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🎯</div>
+                            <h3>Personalized Results</h3>
+                            <p>Get recommendations tailored to your emotional state.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⚡</div>
+                            <h3>Instant Results</h3>
+                            <p>Find your perfect movie in seconds with lightning-fast results.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">📱</div>
+                            <h3>Mobile Optimized</h3>
+                            <p>Seamless movie discovery on any device with responsive design.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">🔍</div>
+                            <h3>Advanced Search</h3>
+                            <p>Refine results with powerful search and filtering options.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">💎</div>
+                            <h3>Premium Experience</h3>
+                            <p>Beautiful, intuitive interface designed for the ultimate user experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Moods Tab Content -->
+        <div class="tab-content" id="moods-tab">
+            <section class="mood-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2>Choose Your Mood</h2>
+                        <p>Select how you're feeling and let us find the perfect movie to match your vibe</p>
+                    </div>
+                    <div class="mood-grid">
+                        <div class="mood-card" onclick="selectMood('happy')">
+                            <div class="mood-icon">😊</div>
+                            <h3>Happy & Uplifted</h3>
+                            <p>Feeling joyful? Let's keep your spirits high!</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                        <div class="mood-card" onclick="selectMood('sad')">
+                            <div class="mood-icon">😢</div>
+                            <h3>Sad & Melancholic</h3>
+                            <p>Need comfort? We'll find films that soothe your heart.</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                        <div class="mood-card" onclick="selectMood('excited')">
+                            <div class="mood-icon">🤩</div>
+                            <h3>Excited & Energetic</h3>
+                            <p>Full of energy? Let's channel that into thrilling entertainment!</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                        <div class="mood-card" onclick="selectMood('relaxed')">
+                            <div class="mood-icon">😌</div>
+                            <h3>Relaxed & Peaceful</h3>
+                            <p>Feeling calm? Enjoy something gentle and soothing.</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                        <div class="mood-card" onclick="selectMood('adventurous')">
+                            <div class="mood-icon">🏔️</div>
+                            <h3>Adventurous & Bold</h3>
+                            <p>Ready for adventure? Let's find something epic!</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                        <div class="mood-card" onclick="selectMood('romantic')">
+                            <div class="mood-icon">💕</div>
+                            <h3>Romantic & Dreamy</h3>
+                            <p>Feeling love in the air? Let's make your heart flutter!</p>
+                            <div class="mood-arrow">→</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="recommendations-section hidden" id="recommendations">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2>Your <span class="highlight" id="mood-title">Mood</span> Recommendations</h2>
+                        <p>Here are amazing movies that perfectly match your current vibe</p>
+                    </div>
+                    
+                    <div class="search-container">
+                        <div class="search-box">
+                            <input type="text" class="search-input" id="searchInput" placeholder="Search within your mood recommendations...">
+                            <button class="search-btn" onclick="searchMovies()">
+                                <span class="btn-icon">🔍</span>
+                                Search
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="loading-spinner hidden" id="loading">
+                        <div class="spinner"></div>
+                        <p>Finding the perfect movies for your mood...</p>
+                    </div>
+
+                    <div class="movie-grid" id="movieGrid"></div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Favourites Tab Content -->
+        <div class="tab-content" id="favourites-tab">
+            <section class="favourites-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2>My Favourites</h2>
+                        <p>Your personal collection of saved movies</p>
+                    </div>
+                    
+                    <div class="favourites-content">
+                        <div class="favourites-info">
+                            <div class="favourites-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number" id="favouritesCount">0</span>
+                                    <span class="stat-label">Movies Saved</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="favourites-grid" id="favouritesGrid">
+                            <div class="empty-favourites">
+                                <div class="empty-icon">❤️</div>
+                                <h3>No Favourites Yet</h3>
+                                <p>Start adding movies to your favourites list by browsing moods or searching for movies!</p>
+                                <button class="btn btn-primary" onclick="switchToTab('moods')">
+                                    <span class="btn-icon">😊</span>
+                                    Explore Moods
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- About Tab Content -->
+        <div class="tab-content" id="about-tab">
+            <section class="about-section">
+                <div class="section-container">
+                    <div class="section-header">
+                        <h2>About MoodFlix</h2>
+                        <p>Discover the story behind the world's most intelligent mood-based movie recommendation system</p>
+                    </div>
+                    
+                    <div class="about-content">
+                        <div class="about-text">
+                            <h3>Our Mission</h3>
+                            <p>At MoodFlix, we believe movies have the power to transform emotions and enhance daily experiences. Our mission is to bridge the gap between how you feel and what you watch.</p>
+                            
+                            <h3>How It Works</h3>
+                            <p>Our AI system analyzes your selected mood and cross-references it with our movie database. We consider genre, tone, pacing, and emotional themes for perfect recommendations.</p>
+                            
+                            <h3>The Technology</h3>
+                            <p>Powered by machine learning algorithms and integrated with the OMDb API, MoodFlix provides accurate movie information including ratings, plots, and release details.</p>
+                        </div>
+                        
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <div class="feature-icon">🎭</div>
+                                <h3>Mood Analysis</h3>
+                                <p>Sophisticated algorithms that understand emotional nuances and cinematic impact.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🎬</div>
+                                <h3>Vast Database</h3>
+                                <p>Access to thousands of movies with detailed information and ratings.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🔮</div>
+                                <h3>Smart Predictions</h3>
+                                <p>AI-powered suggestions that learn from your preferences and improve over time.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">⚡</div>
+                                <h3>Lightning Fast</h3>
+                                <p>Instant results with our optimized recommendation engine.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">🎨</div>
+                                <h3>Beautiful Design</h3>
+                                <p>Modern, intuitive interface designed for the best user experience.</p>
+                            </div>
+                            <div class="feature-card">
+                                <div class="feature-icon">📱</div>
+                                <h3>Always Accessible</h3>
+                                <p>Available 24/7 on any device with responsive design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MoodFlix</h4>
+                    <p>Where your mood meets the perfect movie. Experience intelligent movie recommendations that understand how you feel.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><button onclick="switchToTab('home')">Home</button></li>
+                        <li><button onclick="switchToTab('moods')">Moods</button></li>
+                        <li><button onclick="switchToTab('favourites')">Favourites</button></li>
+                        <li><button onclick="switchToTab('about')">About</button></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#" class="social-link">Twitter</a></li>
+                        <li><a href="#" class="social-link">Instagram</a></li>
+                        <li><a href="#" class="social-link">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MoodFlix. All rights reserved. Made with ❤️ for movie lovers everywhere.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
